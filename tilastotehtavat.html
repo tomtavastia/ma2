@@ -1,0 +1,204 @@
+
+<!-- aunis_iyh_nilaairetam_n:(kt)_tynillop_telo -->
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Tilastotehtävät</title>
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    <script id="MathJax-script" async
+      src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+    </script>
+    <style>
+        body {
+            background-color: #f2f2f2;
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+        .task {
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <h2>Tilastotehtävät</h2>
+    <p>Ohje: Kannattaa laittaa suuruusjärjestys ensin esim. paperille!</p>
+
+    <div class="task">
+        <p>1. Aineisto: [1, 2, 2, 3, 4]</p>
+        <p>Moodi: <input id="answer1_1" type="text"/></p>
+        <p>Mediaani: <input id="answer1_2" type="text"/></p>
+        <p>Keskiarvo: <input id="answer1_3" type="text"/></p>
+        <button onclick="checkAnswer(1)">Tarkista</button>
+        <div id="feedback1"></div>
+        <div id="solution1" style="display:none; margin-top:5px;">
+            Ratkaisu: Moodi = 2, Mediaani = 2, Keskiarvo = 2,4
+        </div>
+    </div>
+    
+    <div class="task">
+        <p>2. Aineisto: [5, 7, 8, 5, 6]</p>
+        <p>Moodi: <input id="answer2_1" type="text"/></p>
+        <p>Mediaani: <input id="answer2_2" type="text"/></p>
+        <p>Keskiarvo: <input id="answer2_3" type="text"/></p>
+        <button onclick="checkAnswer(2)">Tarkista</button>
+        <div id="feedback2"></div>
+        <div id="solution2" style="display:none; margin-top:5px;">
+            Ratkaisu: Moodi = 5, Mediaani = 6, Keskiarvo = 6,2
+        </div>
+    </div>
+    
+    <div class="task">
+        <p>3. Aineisto: [10, 10, 10, 10, 10]</p>
+        <p>Moodi: <input id="answer3_1" type="text"/></p>
+        <p>Mediaani: <input id="answer3_2" type="text"/></p>
+        <p>Keskiarvo: <input id="answer3_3" type="text"/></p>
+        <button onclick="checkAnswer(3)">Tarkista</button>
+        <div id="feedback3"></div>
+        <div id="solution3" style="display:none; margin-top:5px;">
+            Ratkaisu: Moodi = 10, Mediaani = 10, Keskiarvo = 10
+        </div>
+    </div>
+    
+    <div class="task">
+        <p>4. Aineisto: [3, 1, 4, 1, 5]</p>
+        <p>Moodi: <input id="answer4_1" type="text"/></p>
+        <p>Mediaani: <input id="answer4_2" type="text"/></p>
+        <p>Keskiarvo: <input id="answer4_3" type="text"/></p>
+        <button onclick="checkAnswer(4)">Tarkista</button>
+        <div id="feedback4"></div>
+        <div id="solution4" style="display:none; margin-top:5px;">
+            Ratkaisu: Moodi = 1, Mediaani = 3, Keskiarvo = 2,8
+        </div>
+    </div>
+    
+    <div class="task">
+        <p>5. Aineisto: [6, 7, 8, 9, 10]</p>
+        <p>Moodi: <input id="answer5_1" type="text"/></p>
+        <p>Mediaani: <input id="answer5_2" type="text"/></p>
+        <p>Keskiarvo: <input id="answer5_3" type="text"/></p>
+        <button onclick="checkAnswer(5)">Tarkista</button>
+        <div id="feedback5"></div>
+        <div id="solution5" style="display:none; margin-top:5px;">
+            Ratkaisu: Moodi = 6, Mediaani = 8, Keskiarvo = 8
+        </div>
+    </div>
+    
+    <div class="task">
+        <p>6. Aineisto: [2, 3, 3, 3, 4]</p>
+        <p>Moodi: <input id="answer6_1" type="text"/></p>
+        <p>Mediaani: <input id="answer6_2" type="text"/></p>
+        <p>Keskiarvo: <input id="answer6_3" type="text"/></p>
+        <button onclick="checkAnswer(6)">Tarkista</button>
+        <div id="feedback6"></div>
+        <div id="solution6" style="display:none; margin-top:5px;">
+            Ratkaisu: Moodi = 3, Mediaani = 3, Keskiarvo = 3
+        </div>
+    </div>
+    
+    <div class="task">
+        <p>7. Aineisto: [1, 2, 3, 4, 5]</p>
+        <p>Moodi: <input id="answer7_1" type="text"/></p>
+        <p>Mediaani: <input id="answer7_2" type="text"/></p>
+        <p>Keskiarvo: <input id="answer7_3" type="text"/></p>
+        <button onclick="checkAnswer(7)">Tarkista</button>
+        <div id="feedback7"></div>
+        <div id="solution7" style="display:none; margin-top:5px;">
+            Ratkaisu: Moodi = 1, Mediaani = 3, Keskiarvo = 3
+        </div>
+    </div>
+    
+    <div class="task">
+        <p>8. Aineisto: [9, 8, 7, 6, 5]</p>
+        <p>Moodi: <input id="answer8_1" type="text"/></p>
+        <p>Mediaani: <input id="answer8_2" type="text"/></p>
+        <p>Keskiarvo: <input id="answer8_3" type="text"/></p>
+        <button onclick="checkAnswer(8)">Tarkista</button>
+        <div id="feedback8"></div>
+        <div id="solution8" style="display:none; margin-top:5px;">
+            Ratkaisu: Moodi = 9, Mediaani = 7, Keskiarvo = 7
+        </div>
+    </div>
+    
+    <div class="task">
+        <p>9. Aineisto: [4, 4, 4, 5, 6]</p>
+        <p>Moodi: <input id="answer9_1" type="text"/></p>
+        <p>Mediaani: <input id="answer9_2" type="text"/></p>
+        <p>Keskiarvo: <input id="answer9_3" type="text"/></p>
+        <button onclick="checkAnswer(9)">Tarkista</button>
+        <div id="feedback9"></div>
+        <div id="solution9" style="display:none; margin-top:5px;">
+            Ratkaisu: Moodi = 4, Mediaani = 4, Keskiarvo = 4,6
+        </div>
+    </div>
+    
+    <div class="task">
+        <p>10. Aineisto: [7, 8, 9, 10, 11]</p>
+        <p>Moodi: <input id="answer10_1" type="text"/></p>
+        <p>Mediaani: <input id="answer10_2" type="text"/></p>
+        <p>Keskiarvo: <input id="answer10_3" type="text"/></p>
+        <button onclick="checkAnswer(10)">Tarkista</button>
+        <div id="feedback10"></div>
+        <div id="solution10" style="display:none; margin-top:5px;">
+            Ratkaisu: Moodi = 7, Mediaani = 9, Keskiarvo = 9
+        </div>
+    </div>
+    
+<script>
+function checkAnswer(index) {
+    const correctAnswers = {
+        "1_1": "2",
+        "1_2": "2",
+        "1_3": "2,4",
+        "2_1": "5",
+        "2_2": "6",
+        "2_3": "6,2",
+        "3_1": "10",
+        "3_2": "10",
+        "3_3": "10",
+        "4_1": "1",
+        "4_2": "3",
+        "4_3": "2,8",
+        "5_1": "6",
+        "5_2": "8",
+        "5_3": "8",
+        "6_1": "3",
+        "6_2": "3",
+        "6_3": "3",
+        "7_1": "1",
+        "7_2": "3",
+        "7_3": "3",
+        "8_1": "9",
+        "8_2": "7",
+        "8_3": "7",
+        "9_1": "4",
+        "9_2": "4",
+        "9_3": "4,6",
+        "10_1": "7",
+        "10_2": "9",
+        "10_3": "9",
+
+    };
+    let allCorrect = true;
+    for (let j = 1; j <= 3; j++) {
+        const userAnswer = document.getElementById("answer" + index + "_" + j).value.trim();
+        const correct = correctAnswers[index + "_" + j];
+        const feedback = document.getElementById("feedback" + index);
+        if (userAnswer !== correct) {
+            allCorrect = false;
+        }
+    }
+    const feedback = document.getElementById("feedback" + index);
+    const solution = document.getElementById("solution" + index);
+    if (allCorrect) {
+        feedback.innerHTML = "Oikein!";
+        feedback.style.color = "green";
+    } else {
+        feedback.innerHTML = "Väärin. Katso oikeat vastaukset alta.";
+        feedback.style.color = "red";
+    }
+    solution.style.display = "block";
+}
+</script>
+</body>
+</html>

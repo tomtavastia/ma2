@@ -1,0 +1,70 @@
+<!-- aunis_iyh_nilaairetam_n:(kt)_tynillop_telo -->
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <title>Verrantoyhtälötehtävät</title>
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    <script id="MathJax-script" async
+      src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+    </script>
+    <style>
+        body {
+            background-color: #f2f2f2;
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+        input {
+            margin-right: 10px;
+        }
+        button {
+            margin-right: 10px;
+        }
+        .task {
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <h2>Ohje: Ratkaise yhtälöt</h2>
+
+    <div class="task"><p>1. \( \frac{3}{x} = \frac{6}{8} \)</p><input id="answer1" type="text"/><button onclick="checkAnswer(1)">Tarkista</button><div id="feedback1"></div><div id="solution1" style="display:none; margin-top:5px;">Ratkaisu: \( 3 \cdot 8 = 6x \Rightarrow x = \frac{24}{6} = 4 \)</div></div>
+    <div class="task"><p>2. \( \frac{x}{5} = \frac{2}{3} \)</p><input id="answer2" type="text"/><button onclick="checkAnswer(2)">Tarkista</button><div id="feedback2"></div><div id="solution2" style="display:none; margin-top:5px;">Ratkaisu: \( x \cdot 3 = 5 \cdot 2 \Rightarrow x = \frac{10}{3} \approx 3,33 \)</div></div>
+    <div class="task"><p>3. \( \frac{7}{x} = \frac{14}{20} \)</p><input id="answer3" type="text"/><button onclick="checkAnswer(3)">Tarkista</button><div id="feedback3"></div><div id="solution3" style="display:none; margin-top:5px;">Ratkaisu: \( 7 \cdot 20 = 14x \Rightarrow x = \frac{140}{14} = 10 \)</div></div>
+    <div class="task"><p>4. \( \frac{x}{4} = \frac{9}{12} \)</p><input id="answer4" type="text"/><button onclick="checkAnswer(4)">Tarkista</button><div id="feedback4"></div><div id="solution4" style="display:none; margin-top:5px;">Ratkaisu: \( 12x = 4 \cdot 9 \Rightarrow x = \frac{36}{12} = 3 \)</div></div>
+    <div class="task"><p>5. \( \frac{5}{x} = \frac{10}{15} \)</p><input id="answer5" type="text"/><button onclick="checkAnswer(5)">Tarkista</button><div id="feedback5"></div><div id="solution5" style="display:none; margin-top:5px;">Ratkaisu: \( 5 \cdot 15 = 10x \Rightarrow x = \frac{75}{10} = 7,5 \)</div></div>
+    <div class="task"><p>6. \( \frac{x}{6} = \frac{3}{4} \)</p><input id="answer6" type="text"/><button onclick="checkAnswer(6)">Tarkista</button><div id="feedback6"></div><div id="solution6" style="display:none; margin-top:5px;">Ratkaisu: \( 4x = 6 \cdot 3 \Rightarrow x = \frac{18}{4} = 4,5 \)</div></div>
+    <div class="task"><p>7. \( \frac{2}{x} = \frac{8}{12} \)</p><input id="answer7" type="text"/><button onclick="checkAnswer(7)">Tarkista</button><div id="feedback7"></div><div id="solution7" style="display:none; margin-top:5px;">Ratkaisu: \( 2 \cdot 12 = 8x \Rightarrow x = \frac{24}{8} = 3 \)</div></div>
+    <div class="task"><p>8. \( \frac{x}{9} = \frac{5}{6} \)</p><input id="answer8" type="text"/><button onclick="checkAnswer(8)">Tarkista</button><div id="feedback8"></div><div id="solution8" style="display:none; margin-top:5px;">Ratkaisu: \( 6x = 9 \cdot 5 \Rightarrow x = \frac{45}{6} = 7,5 \)</div></div>
+    <div class="task"><p>9. \( \frac{4}{x} = \frac{6}{9} \)</p><input id="answer9" type="text"/><button onclick="checkAnswer(9)">Tarkista</button><div id="feedback9"></div><div id="solution9" style="display:none; margin-top:5px;">Ratkaisu: \( 4 \cdot 9 = 6x \Rightarrow x = \frac{36}{6} = 6 \)</div></div>
+    <div class="task"><p>10. \( \frac{x}{7} = \frac{2}{5} \)</p><input id="answer10" type="text"/><button onclick="checkAnswer(10)">Tarkista</button><div id="feedback10"></div><div id="solution10" style="display:none; margin-top:5px;">Ratkaisu: \( 5x = 7 \cdot 2 \Rightarrow x = \frac{14}{5} = 2,8 \)</div></div>
+
+    <script>
+        function checkAnswer(index) {
+            const correctAnswers = {
+                1: "4",
+                2: "10/3",
+                3: "10",
+                4: "3",
+                5: "15/2",
+                6: "9/2",
+                7: "3",
+                8: "15/2",
+                9: "6",
+                10: "14/5"
+            };
+            const userAnswer = document.getElementById("answer" + index).value.trim();
+            const feedback = document.getElementById("feedback" + index);
+            const solution = document.getElementById("solution" + index);
+            if (userAnswer === correctAnswers[index]) {
+                feedback.innerHTML = "Oikein!";
+                feedback.style.color = "green";
+            } else {
+                feedback.innerHTML = "Väärin. Oikea vastaus on " + correctAnswers[index];
+                feedback.style.color = "red";
+            }
+            solution.style.display = "block";
+        }
+    </script>
+</body>
+</html>

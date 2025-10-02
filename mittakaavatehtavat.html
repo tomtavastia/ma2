@@ -1,0 +1,160 @@
+<!-- aunis_iyh_nilaairetam_n:(kt)_tynillop_telo -->
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Mittakaavatehtävät</title>
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    <script id="MathJax-script" async
+      src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+    </script>
+    <style>
+        body {
+            background-color: #f2f2f2;
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+        input {
+            margin-right: 10px;
+        }
+        button {
+            margin-right: 10px;
+        }
+        .task {
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <h2>Mittakaavatehtävät</h2>
+    <p>Ohje: Tee tehtävät</p>
+
+    <div class="task">
+        <p>1. Kartalla talon pituus on 5 cm. Mittakaava on 1:100. Kuinka pitkä talo on todellisuudessa?</p>
+        <input id="answer1" type="text"/>
+        <button onclick="checkAnswer(1)">Tarkista</button>
+        <div id="feedback1"></div>
+        <div id="solution1" style="display:none; margin-top:5px;">
+            Ratkaisu: \( 5 \cdot 100 = 500 \text{ cm} = 5 \text{ m} \)
+        </div>
+    </div>
+
+    <div class="task">
+        <p>2. Todellinen pituus on 3 metriä. Mittakaava on 1:50. Kuinka pitkä se on kartalla?</p>
+        <input id="answer2" type="text"/>
+        <button onclick="checkAnswer(2)">Tarkista</button>
+        <div id="feedback2"></div>
+        <div id="solution2" style="display:none; margin-top:5px;">
+            Ratkaisu: \( 300 \div 50 = 6 \text{ cm} \)
+        </div>
+    </div>
+
+    <div class="task">
+        <p>3. Kartalla puiston leveys on 8 cm. Mittakaava on 1:25. Mikä on todellinen leveys?</p>
+        <input id="answer3" type="text"/>
+        <button onclick="checkAnswer(3)">Tarkista</button>
+        <div id="feedback3"></div>
+        <div id="solution3" style="display:none; margin-top:5px;">
+            Ratkaisu: \( 8 \cdot 25 = 200 \text{ cm} = 2 \text{ m} \)
+        </div>
+    </div>
+
+    <div class="task">
+        <p>4. Rakennuksen todellinen korkeus on 10 metriä. Mittakaava on 1:200. Kuinka korkea se on kartalla?</p>
+        <input id="answer4" type="text"/>
+        <button onclick="checkAnswer(4)">Tarkista</button>
+        <div id="feedback4"></div>
+        <div id="solution4" style="display:none; margin-top:5px;">
+            Ratkaisu: \( 1000 \div 200 = 5 \text{ cm} \)
+        </div>
+    </div>
+
+    <div class="task">
+        <p>5. Kartalla tien pituus on 12 cm. Mittakaava on 1:500. Mikä on todellinen pituus?</p>
+        <input id="answer5" type="text"/>
+        <button onclick="checkAnswer(5)">Tarkista</button>
+        <div id="feedback5"></div>
+        <div id="solution5" style="display:none; margin-top:5px;">
+            Ratkaisu: \( 12 \cdot 500 = 6000 \text{ cm} = 60 \text{ m} \)
+        </div>
+    </div>
+
+    <div class="task">
+        <p>6. Todellinen matka on 2 km. Mittakaava on 1:1000. Kuinka pitkä se on kartalla?</p>
+        <input id="answer6" type="text"/>
+        <button onclick="checkAnswer(6)">Tarkista</button>
+        <div id="feedback6"></div>
+        <div id="solution6" style="display:none; margin-top:5px;">
+            Ratkaisu: \( 200000 \div 1000 = 200 \text{ cm} = 2 \text{ m} \)
+        </div>
+    </div>
+
+    <div class="task">
+        <p>7. Kartalla oven korkeus on 10 cm. Mittakaava on 1:20. Mikä on todellinen korkeus?</p>
+        <input id="answer7" type="text"/>
+        <button onclick="checkAnswer(7)">Tarkista</button>
+        <div id="feedback7"></div>
+        <div id="solution7" style="display:none; margin-top:5px;">
+            Ratkaisu: \( 10 \cdot 20 = 200 \text{ cm} = 2 \text{ m} \)
+        </div>
+    </div>
+
+    <div class="task">
+        <p>8. Todellinen pituus on 25 metriä. Mittakaava on 1:250. Kuinka pitkä se on kartalla?</p>
+        <input id="answer8" type="text"/>
+        <button onclick="checkAnswer(8)">Tarkista</button>
+        <div id="feedback8"></div>
+        <div id="solution8" style="display:none; margin-top:5px;">
+            Ratkaisu: \( 2500 \div 250 = 10 \text{ cm} \)
+        </div>
+    </div>
+
+    <div class="task">
+        <p>9. Kartalla rakennuksen leveys on 4 cm. Mittakaava on 1:75. Mikä on todellinen leveys?</p>
+        <input id="answer9" type="text"/>
+        <button onclick="checkAnswer(9)">Tarkista</button>
+        <div id="feedback9"></div>
+        <div id="solution9" style="display:none; margin-top:5px;">
+            Ratkaisu: \( 4 \cdot 75 = 300 \text{ cm} = 3 \text{ m} \)
+        </div>
+    </div>
+
+    <div class="task">
+        <p>10. Todellinen matka on 5 km. Mittakaava on 1:5000. Kuinka pitkä se on kartalla?</p>
+        <input id="answer10" type="text"/>
+        <button onclick="checkAnswer(10)">Tarkista</button>
+        <div id="feedback10"></div>
+        <div id="solution10" style="display:none; margin-top:5px;">
+            Ratkaisu: \( 500000 \div 5000 = 100 \text{ cm} = 1 \text{ m} \)
+        </div>
+    </div>
+
+    <script>
+        function checkAnswer(index) {
+            const correctAnswers = {
+                1: "5",
+                2: "6",
+                3: "2",
+                4: "5",
+                5: "60",
+                6: "2",
+                7: "2",
+                8: "10",
+                9: "3",
+                10: "1"
+            };
+            const userAnswer = document.getElementById("answer" + index).value.trim();
+            const feedback = document.getElementById("feedback" + index);
+            const solution = document.getElementById("solution" + index);
+            if (userAnswer === correctAnswers[index]) {
+                feedback.innerHTML = "Oikein!";
+                feedback.style.color = "green";
+            } else {
+                feedback.innerHTML = "Väärin. Oikea vastaus on " + correctAnswers[index];
+                feedback.style.color = "red";
+            }
+            solution.style.display = "block";
+        }
+    </script>
+</body>
+</html>

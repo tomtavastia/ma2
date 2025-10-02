@@ -1,0 +1,104 @@
+<!-- aunis_iyh_nilaairetam_n:(kt)_tynillop_telo -->
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <title>Yhtälötehtävät</title>
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    <script id="MathJax-script" async
+      src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+    </script>
+    <style>
+        body {
+            background-color: #f2f2f2;
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+        .solution {
+            display: none;
+            margin-top: 5px;
+        }
+    </style>
+</head>
+<body>
+    <p><strong>Ohje:</strong> Ratkaise yhtälöt</p>
+
+    <p>1. \( x + 5 = 12 \)</p>
+    <input id="answer1" type="text"/><button onclick="checkAnswer(1)">Tarkista</button>
+    <div id="feedback1"></div>
+    <div id="solution1" class="solution">Ratkaisu: \( x = 12 - 5 = 7 \)</div>
+
+    <p>2. \( 2x = 18 \)</p>
+    <input id="answer2" type="text"/><button onclick="checkAnswer(2)">Tarkista</button>
+    <div id="feedback2"></div>
+    <div id="solution2" class="solution">Ratkaisu: \( x = \frac{18}{2} = 9 \)</div>
+
+    <p>3. \( x - 3 = 7 \)</p>
+    <input id="answer3" type="text"/><button onclick="checkAnswer(3)">Tarkista</button>
+    <div id="feedback3"></div>
+    <div id="solution3" class="solution">Ratkaisu: \( x = 7 + 3 = 10 \)</div>
+
+    <p>4. \( 3x + 4 = 13 \)</p>
+    <input id="answer4" type="text"/><button onclick="checkAnswer(4)">Tarkista</button>
+    <div id="feedback4"></div>
+    <div id="solution4" class="solution">Ratkaisu: \( 3x = 13 - 4 = 9 \Rightarrow x = \frac{9}{3} = 3 \)</div>
+
+    <p>5. \( 5x - 10 = 0 \)</p>
+    <input id="answer5" type="text"/><button onclick="checkAnswer(5)">Tarkista</button>
+    <div id="feedback5"></div>
+    <div id="solution5" class="solution">Ratkaisu: \( 5x = 10 \Rightarrow x = \frac{10}{5} = 2 \)</div>
+
+    <p>6. \( \frac{x}{4} = 3 \)</p>
+    <input id="answer6" type="text"/><button onclick="checkAnswer(6)">Tarkista</button>
+    <div id="feedback6"></div>
+    <div id="solution6" class="solution">Ratkaisu: \( x = 3 \cdot 4 = 12 \)</div>
+
+    <p>7. \( 2x - 1 = 9 \)</p>
+    <input id="answer7" type="text"/><button onclick="checkAnswer(7)">Tarkista</button>
+    <div id="feedback7"></div>
+    <div id="solution7" class="solution">Ratkaisu: \( 2x = 9 + 1 = 10 \Rightarrow x = \frac{10}{2} = 5 \)</div>
+
+    <p>8. \( 7 = x + 2 \)</p>
+    <input id="answer8" type="text"/><button onclick="checkAnswer(8)">Tarkista</button>
+    <div id="feedback8"></div>
+    <div id="solution8" class="solution">Ratkaisu: \( x = 7 - 2 = 5 \)</div>
+
+    <p>9. \( 4x + 6 = 2x + 10 \)</p>
+    <input id="answer9" type="text"/><button onclick="checkAnswer(9)">Tarkista</button>
+    <div id="feedback9"></div>
+    <div id="solution9" class="solution">Ratkaisu: \( 4x - 2x = 10 - 6 \Rightarrow 2x = 4 \Rightarrow x = \frac{4}{2} = 2 \)</div>
+
+    <p>10. \( 6x - 3 = 3x + 9 \)</p>
+    <input id="answer10" type="text"/><button onclick="checkAnswer(10)">Tarkista</button>
+    <div id="feedback10"></div>
+    <div id="solution10" class="solution">Ratkaisu: \( 6x - 3x = 9 + 3 \Rightarrow 3x = 12 \Rightarrow x = \frac{12}{3} = 4 \)</div>
+
+    <script>
+    function checkAnswer(index) {
+        const correctAnswers = {
+            1: "7",
+            2: "9",
+            3: "10",
+            4: "3",
+            5: "2",
+            6: "12",
+            7: "5",
+            8: "5",
+            9: "2",
+            10: "4"
+        };
+        const userAnswer = document.getElementById("answer" + index).value.trim();
+        const feedback = document.getElementById("feedback" + index);
+        const solution = document.getElementById("solution" + index);
+        if (userAnswer === correctAnswers[index]) {
+            feedback.innerHTML = "Oikein!";
+            feedback.style.color = "green";
+        } else {
+            feedback.innerHTML = "Väärin. Oikea vastaus on " + correctAnswers[index];
+            feedback.style.color = "red";
+        }
+        solution.style.display = "block";
+    }
+    </script>
+</body>
+</html>
